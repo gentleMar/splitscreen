@@ -1,0 +1,33 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "splitscreen"
+version = "0.1.0"
+displayName = "Local Split Screen"
+description = "Two local controller players in one singleplayer world."
+
+[[dependencies.splitscreen]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.splitscreen]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.265,21.2)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.splitscreen]]
+modId = "controlify"
+type = "required"
+versionRange = "[3.0.1,3.1)"
+ordering = "AFTER"
+side = "CLIENT"
+
+[[mixins]]
+config = "splitscreen.mixins.json"

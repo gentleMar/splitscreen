@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "local.splitscreen.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["ControlifyMixin", "IntegratedServerAccessor", "MinecraftMixin", "RenderSystemMixin", "ServerConnectionListenerAccessor", "WindowFramebufferAccessor", "WindowMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

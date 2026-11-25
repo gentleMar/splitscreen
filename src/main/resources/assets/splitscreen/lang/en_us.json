@@ -1,0 +1,16 @@
+{
+  "splitscreen.title": "Local Split Screen",
+  "splitscreen.start": "Launch Player 2",
+  "splitscreen.stop": "End Local Split Screen",
+  "splitscreen.pair.host": "Press Start / Options on Player 1's controller",
+  "splitscreen.pair.guest": "Press Start / Options on Player 2's controller",
+  "splitscreen.pair.count": "Controllers detected: %s",
+  "splitscreen.pair.available": "Controllers available for Player 2: %s",
+  "splitscreen.pair.assigned": "Controller selected: %s",
+  "splitscreen.starting": "Starting Player 2. Pair the second controller when the right pane is ready.",
+  "splitscreen.closing": "Player 2 is still closing.",
+  "splitscreen.ended": "Player 2 left the game.",
+  "splitscreen.failed": "Start failed. Check the split screen logs.",
+  "splitscreen.guest.ended": "Local split screen ended.",
+  "splitscreen.guest.reserved": "This local session is reserved for Player 2."
+}

@@ -1,0 +1,16 @@
+{
+  "splitscreen.title": "本地双人分屏",
+  "splitscreen.start": "启动玩家 2",
+  "splitscreen.stop": "结束本地双人分屏",
+  "splitscreen.pair.host": "用玩家 1 的手柄按菜单键（Start / Options）",
+  "splitscreen.pair.guest": "用玩家 2 的手柄按菜单键（Start / Options）",
+  "splitscreen.pair.count": "已检测到 %s 个手柄",
+  "splitscreen.pair.available": "玩家 2 可用手柄：%s",
+  "splitscreen.pair.assigned": "已选手柄：%s",
+  "splitscreen.starting": "正在启动玩家 2，请在右半屏出现提示后配对手柄。",
+  "splitscreen.closing": "玩家 2 正在退出，请稍等。",
+  "splitscreen.ended": "玩家 2 已退出。",
+  "splitscreen.failed": "启动失败，请查看分屏日志。",
+  "splitscreen.guest.ended": "本地双人分屏已结束。",
+  "splitscreen.guest.reserved": "这个本地会话仅供玩家 2 加入。"
+}
